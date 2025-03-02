@@ -22,3 +22,8 @@ Once the graph or dashboard is created, we use the **QuickSight API** to generat
 
 ## Dependency on Amazon S3 and QuickSight
 Our app depends on **Amazon S3** for storing datasets (CSV, JSON) and **Amazon QuickSight** to generate and visualize data. QuickSight pulls data directly from S3 to create and display the dashboards in our app.
+
+## Useful Sources
+- [QuickSight YouTube Video](https://www.youtube.com/watch?v=4-8cXuZzKTg)
+- [QuickSight Documentation](https://docs.aws.amazon.com/quicksight/latest/user/welcome.html)
+- [AWS SDK for JavaScript](https://docs.aws.amazon.com/sdk-for-javascript/v3/developer-guide/quickstart-browser.html)
