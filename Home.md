@@ -14,6 +14,6 @@ To begin using or contributing to the project, visit the [README.md](https://git
 The project follows the [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) and uses [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/). Please adhere to these practices when contributing. Pull requests should target the develop branch.
 
 * For detailed contribution guidelines, see the [Definition of Done](https://cpnv-es-ngy.gitbook.io/bi1-backlog/projet/definition-of-done).
-* For informations about the implementation process, see the [roadmap](https://cpnv-es-ngy.gitbook.io/bi1-backlog/projet/roadmap).
+* For informations about the implementation process, see the [roadmap](https://cpnv-es-ngy.gitbook.io/ria2-backlog/roadmap).
 
 
