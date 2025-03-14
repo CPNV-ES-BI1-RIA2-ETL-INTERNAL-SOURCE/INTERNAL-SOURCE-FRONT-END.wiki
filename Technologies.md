@@ -22,3 +22,15 @@ This [site](https://www.geeksforgeeks.org/difference-between-typescript-and-java
 
 ## PlantUML
 We chose [PlantUML](https://plantuml.com/guide) for all our UML diagrams because it allows us to create high-quality, text-based UML diagrams quickly and in a version-controlled manner. Unlike traditional UML tools like Astah, which store diagrams in binary files, PlantUML enables diagrams-as-code, making it easy to track changes in Git and collaborate efficiently.
+
+## Keycloak-angular
+We chose [keycloak-angular](https://www.npmjs.com/package/keycloak-angular) to integrate our Angular application with Keycloak for authentication. The library was selected primarily for these essential features:
+
+* Easy initialization through Angular's dependency injection
+* Simplified login/logout flows through a clean API
+* Easy access to user profile information
+
+As a beneficial addition, it also provides route protection through guards that can restrict access based on authentication state or user roles.
+
+This focused solution allows us to implement secure authentication with minimal configuration while avoiding the complexity of manually implementing OAuth 2.0/OpenID Connect protocols.
+
