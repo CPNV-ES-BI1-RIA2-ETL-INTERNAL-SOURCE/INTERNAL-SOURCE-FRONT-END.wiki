@@ -6,6 +6,7 @@ With these additional requirements :
 * The [Mobile First Design](https://www.geeksforgeeks.org/mobile-first-design/) approach is applied.
 * Follow the [Modzila](https://developer.mozilla.org/en-US/docs/Web/HTML/Element) standards on the choice of tags.
 * Guarantee the state of the elements (e.g. when the page is reloaded).
+* Pages design are explained with the separation of components as [shown](https://v17.angular.io/start#take-a-tour-of-the-example-application).
 
 **Note :** For sequence diagrams, it's needed to translate how actions are managed by each service. (for example, how messages are distributed on a login fail).
 
