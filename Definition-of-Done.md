@@ -2,6 +2,13 @@
 ## Global
 * You need to respect the [Global Definition of Done](https://cpnv-es-ngy.gitbook.io/bi1-backlog/projet/definition-of-done)
 
+With these additional requirements : 
+* The [Mobile First Design](https://www.geeksforgeeks.org/mobile-first-design/) approach is applied.
+* Follow the [Modzila](https://developer.mozilla.org/en-US/docs/Web/HTML/Element) standards on the choice of tags.
+* Guarantee the state of the elements (e.g. when the page is reloaded).
+
+**Note :** For sequence diagrams, it's needed to translate how actions are managed by each service. (for example, how messages are distributed on a login fail).
+
 ## Branching workflow
 * Branches follow the [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
 * Before any code is merged in develop, it must be reviewed and approved by an other person.
@@ -17,6 +24,7 @@
 * Code respect : 
   * [Angular coding style guide](https://angular.dev/style-guide).
   * [ECMAScript® 2015 Language Specification](https://262.ecma-international.org/6.0/).
+  * [Modzila](https://developer.mozilla.org/en-US/docs/Web/HTML/Element) 
 * Any class that is used by another must provide an interface, to facilitate the principles of dependency injection and mocking (except for structures with no logic and simple utilities).
 * Log crucial information (like exceptions) with a logger.
   * Exceptions rethrown must not lost the initial stack trace and message.
