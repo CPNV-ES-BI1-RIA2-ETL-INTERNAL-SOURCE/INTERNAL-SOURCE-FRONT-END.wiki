@@ -7,6 +7,7 @@ With these additional requirements :
 * Follow the [Modzila](https://developer.mozilla.org/en-US/docs/Web/HTML/Element) standards on the choice of tags.
 * Guarantee the state of the elements (e.g. when the page is reloaded).
 * Pages design are explained with the separation of components as [shown](https://v17.angular.io/start#take-a-tour-of-the-example-application).
+* Id's and classes should follow this norm in html [Using id and classes in html](https://github.com/CPNV-ES-BI1-RIA2-ETL-INTERNAL-SOURCE/INTERNAL-SOURCE-FRONT-END/wiki/Using-id-and-classes-in-html)
 
 **Note :** For sequence diagrams, it's needed to translate how actions are managed by each service. (for example, how messages are distributed on a login fail).
 
