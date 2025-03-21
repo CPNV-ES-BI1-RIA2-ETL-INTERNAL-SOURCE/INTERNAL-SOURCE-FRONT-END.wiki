@@ -11,3 +11,4 @@
 
 ## Technical
 * [Using dialog over an alert](https://github.com/CPNV-ES-BI1-RIA2-ETL-INTERNAL-SOURCE/INTERNAL-SOURCE-FRONT-END/wiki/Using-dialog-over-an-alert)
+* [Using id and classes in html](https://github.com/CPNV-ES-BI1-RIA2-ETL-INTERNAL-SOURCE/INTERNAL-SOURCE-FRONT-END/wiki/Using-id-and-classes-in-html)
