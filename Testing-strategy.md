@@ -103,6 +103,8 @@ The issue was that Angular’s injection system (`inject()`) does not exist on t
 
 Unlike frameworks like React, where dependency injection is manual, Angular uses its own built-in Dependency Injection (DI) system, which Playwright cannot override directly in the browser context.
 
+_This problem explain why unit tests were implemented after the Layout was created._
+
 ## Final Decision & Solution
 Since mocking services inside Playwright was not feasible, we decided to abandon E2E testing with Playwright and instead focus entirely on unit testing using Angular’s built-in tools (`Jasmine` and `Karma`).
 
