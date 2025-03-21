@@ -37,6 +37,7 @@ With these additional requirements :
 
 ## Conception
 * Class diagrams are up to date.
+* Public element must have a short description, parametter and output explained.
 * A image preview is exported at the enf of sprint (not after each modification).
 * The class diagram is in the main repository and tracked with the code.
 * External dependencies (at least, important ones) are mentioned in the class diagram.
