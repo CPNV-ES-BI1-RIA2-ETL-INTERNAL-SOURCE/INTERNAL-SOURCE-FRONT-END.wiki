@@ -11,6 +11,8 @@
 
 ![Block and elements](https://en.bem.info/cPrdQL4EZZdhPIrcYOayygPBSm4.png)
 
+**This only applies to personalised and necessary elements for exemple we are using tailwind so if elements already exist we dont need to follow theses.**
+
 ## 2. Naming Rules
 - Classes:
   - Block: `block-name`
