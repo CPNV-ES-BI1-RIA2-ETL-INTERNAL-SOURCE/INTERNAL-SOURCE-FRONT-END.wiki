@@ -8,6 +8,7 @@
 ## Features
 * [Graph generation](https://github.com/CPNV-ES-BI1-RIA2-ETL-INTERNAL-SOURCE/INTERNAL-SOURCE-FRONT-END/wiki/Graph-generation)
 * [Authentication service](https://github.com/CPNV-ES-BI1-RIA2-ETL-INTERNAL-SOURCE/INTERNAL-SOURCE-FRONT-END/wiki/Authentication-service)
+* [Dashboard service](https://github.com/CPNV-ES-BI1-RIA2-ETL-INTERNAL-SOURCE/INTERNAL-SOURCE-FRONT-END/wiki/Dashboard-service)
 
 ## Technical
 * [Using dialog over an alert](https://github.com/CPNV-ES-BI1-RIA2-ETL-INTERNAL-SOURCE/INTERNAL-SOURCE-FRONT-END/wiki/Using-dialog-over-an-alert)
